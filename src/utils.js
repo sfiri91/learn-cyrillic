@@ -1,6 +1,8 @@
 const KEY = "cyrillic-progress-v1";
 export function load() { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }
 export function save(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {} }
+// What the voice should read for letters it pronounces badly on their own
+const SPOKEN = { "Й": "ой" };
 export function say(t) {
   try { const u = new SpeechSynthesisUtterance(t); u.lang = "ru-RU"; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
 }
