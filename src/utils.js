@@ -4,7 +4,7 @@ export function save(p) { try { localStorage.setItem(KEY, JSON.stringify(p)); } 
 // What the voice should read for letters it pronounces badly on their own
 const SPOKEN = { "Й": "ой" };
 export function say(t) {
-  try { const u = new SpeechSynthesisUtterance(t); u.lang = "ru-RU"; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
+  try { const u = new SpeechSynthesisUtterance(SPOKEN[t] || t); u.lang = "ru-RU"; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
 }
 export const learned = (p, l) => (p[l] || 0) >= 2;
 export const rnd = (a) => a[Math.floor(Math.random() * a.length)];
