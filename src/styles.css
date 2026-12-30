@@ -10,11 +10,11 @@ h1{font-size:20px;margin:4px 0 12px;text-align:center}
 .tabs{display:flex;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin-bottom:14px}
 .tabs button{flex:1;padding:9px;border:0;border-radius:9px;background:none;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
 .tabs button.on{background:var(--accent);color:var(--accent-ink)}
-.stage{display:grid;grid-template-columns:1fr 1.2fr 1fr;grid-template-rows:auto auto auto;gap:10px;align-items:center;justify-items:center;margin:8px 0 14px}
+.stage{display:grid;grid-template-columns:1fr 1.2fr 1fr;grid-template-rows:auto auto;gap:10px;align-items:center;justify-items:center;margin:8px 0 14px}
 .pic{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center;width:100%}
 .pic .e{font-size:42px;line-height:1.1}
 .pic .w{font-size:14px;margin-top:4px;color:var(--muted)}
-.p1{grid-area:1/1}.p2{grid-area:1/3}.p3{grid-area:3/2}
+.p1{grid-area:1/1}.p2{grid-area:1/2}p3{grid-area:1/3}
 .keywrap{grid-area:2/2;width:100%}
 .key{width:100%;aspect-ratio:1/1;background:var(--key);border:2px solid var(--key-edge);border-bottom-width:8px;border-radius:22px;display:flex;flex-direction:column;align-items:center;justify-content:center;font:inherit;color:var(--ink);cursor:pointer;transition:transform .08s}
 .key:active{transform:translateY(4px);border-bottom-width:4px}

@@ -20,7 +20,7 @@ export default function Learn({ idx, setIdx, p }) {
       <div className="info">
         <div className="snd">{snd === "—" ? "silent" : snd}</div>
         <div className="hint">{hint}</div>
-        <div className="small" style={{ marginTop: 6 }}>Tap the key to hear it</div>
+        <div className="small" style={{ marginTop: 6 }}>Tap the above big key to hear the letter</div>
       </div>
       <div className="nav">
         <button className="btn" onClick={() => go(-1)}>← Back</button>
